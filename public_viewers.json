@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T05:04:18.830804+00:00",
+  "updated_at": "2026-11-29T05:09:25.191131+00:00",
   "count": 314,
   "leaderboards": {
     "level": [
@@ -1476,6 +1476,20 @@
       },
       {
         "rank": 106,
+        "username": "baeelee_",
+        "display_name": "baeelee_",
+        "level": 1,
+        "xp": 100,
+        "value": 100,
+        "watch_seconds": 1200,
+        "messages": 0,
+        "visits": 4,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
+      },
+      {
+        "rank": 107,
         "username": "sultan_dudayev",
         "display_name": "sultan_dudayev",
         "level": 1,
@@ -1489,7 +1503,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/bcc50598-2a1c-4038-ab8a-3f68c4c865db-profile_image-300x300.png"
       },
       {
-        "rank": 107,
+        "rank": 108,
         "username": "masik_nga",
         "display_name": "masik_nga",
         "level": 0,
@@ -1503,7 +1517,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8fc5c8-d2e5-4034-b3b4-d8dff27ef9b6-profile_image-300x300.jpeg"
       },
       {
-        "rank": 108,
+        "rank": 109,
         "username": "sowajkeee123",
         "display_name": "sowajkeee123",
         "level": 0,
@@ -1515,20 +1529,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/998f01ae-def8-11e9-b95c-784f43822e80-profile_image-300x300.png"
-      },
-      {
-        "rank": 109,
-        "username": "baeelee_",
-        "display_name": "baeelee_",
-        "level": 0,
-        "xp": 90,
-        "value": 90,
-        "watch_seconds": 1080,
-        "messages": 0,
-        "visits": 4,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
       },
       {
         "rank": 110,
@@ -4138,6 +4138,20 @@
       },
       {
         "rank": 106,
+        "username": "baeelee_",
+        "display_name": "baeelee_",
+        "level": 1,
+        "xp": 100,
+        "value": 1200,
+        "watch_seconds": 1200,
+        "messages": 0,
+        "visits": 4,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
+      },
+      {
+        "rank": 107,
         "username": "sultan_dudayev",
         "display_name": "sultan_dudayev",
         "level": 1,
@@ -4151,7 +4165,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/bcc50598-2a1c-4038-ab8a-3f68c4c865db-profile_image-300x300.png"
       },
       {
-        "rank": 107,
+        "rank": 108,
         "username": "masik_nga",
         "display_name": "masik_nga",
         "level": 0,
@@ -4165,7 +4179,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8fc5c8-d2e5-4034-b3b4-d8dff27ef9b6-profile_image-300x300.jpeg"
       },
       {
-        "rank": 108,
+        "rank": 109,
         "username": "sowajkeee123",
         "display_name": "sowajkeee123",
         "level": 0,
@@ -4177,20 +4191,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/998f01ae-def8-11e9-b95c-784f43822e80-profile_image-300x300.png"
-      },
-      {
-        "rank": 109,
-        "username": "baeelee_",
-        "display_name": "baeelee_",
-        "level": 0,
-        "xp": 90,
-        "value": 1080,
-        "watch_seconds": 1080,
-        "messages": 0,
-        "visits": 4,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
       },
       {
         "rank": 110,
@@ -6034,10 +6034,10 @@
         "rank": 21,
         "username": "baeelee_",
         "display_name": "baeelee_",
-        "level": 0,
-        "xp": 90,
+        "level": 1,
+        "xp": 100,
         "value": 4,
-        "watch_seconds": 1080,
+        "watch_seconds": 1200,
         "messages": 0,
         "visits": 4,
         "clips": 0,
@@ -7372,6 +7372,20 @@
           },
           {
             "rank": 3,
+            "username": "baeelee_",
+            "display_name": "baeelee_",
+            "level": 1,
+            "xp": 35,
+            "value": 35,
+            "watch_seconds": 420,
+            "messages": 0,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
+          },
+          {
+            "rank": 4,
             "username": "nightmaregirlyy",
             "display_name": "Nightmaregirlyy",
             "level": 0,
@@ -7385,7 +7399,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5c084eec-7015-4250-85ab-075efaf58bd1-profile_image-300x300.png"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "username": "chloeey_",
             "display_name": "chloeey_",
             "level": 1,
@@ -7399,7 +7413,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/064aaf3d-fc40-4627-ad42-f69a01855e0c-profile_image-300x300.png"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "username": "jinnibabe",
             "display_name": "Jinnibabe",
             "level": 0,
@@ -7411,20 +7425,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/4c4a99d5-2db3-42ad-87a7-5ac0b76eb3bb-profile_image-300x300.png"
-          },
-          {
-            "rank": 6,
-            "username": "baeelee_",
-            "display_name": "baeelee_",
-            "level": 0,
-            "xp": 25,
-            "value": 25,
-            "watch_seconds": 300,
-            "messages": 0,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
           },
           {
             "rank": 7,
@@ -7514,6 +7514,20 @@
           },
           {
             "rank": 3,
+            "username": "baeelee_",
+            "display_name": "baeelee_",
+            "level": 1,
+            "xp": 35,
+            "value": 420,
+            "watch_seconds": 420,
+            "messages": 0,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
+          },
+          {
+            "rank": 4,
             "username": "nightmaregirlyy",
             "display_name": "Nightmaregirlyy",
             "level": 0,
@@ -7527,7 +7541,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/5c084eec-7015-4250-85ab-075efaf58bd1-profile_image-300x300.png"
           },
           {
-            "rank": 4,
+            "rank": 5,
             "username": "chloeey_",
             "display_name": "chloeey_",
             "level": 1,
@@ -7541,7 +7555,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/064aaf3d-fc40-4627-ad42-f69a01855e0c-profile_image-300x300.png"
           },
           {
-            "rank": 5,
+            "rank": 6,
             "username": "jinnibabe",
             "display_name": "Jinnibabe",
             "level": 0,
@@ -7553,20 +7567,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/4c4a99d5-2db3-42ad-87a7-5ac0b76eb3bb-profile_image-300x300.png"
-          },
-          {
-            "rank": 6,
-            "username": "baeelee_",
-            "display_name": "baeelee_",
-            "level": 0,
-            "xp": 25,
-            "value": 300,
-            "watch_seconds": 300,
-            "messages": 0,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
           },
           {
             "rank": 7,
@@ -7688,10 +7688,10 @@
             "rank": 4,
             "username": "baeelee_",
             "display_name": "baeelee_",
-            "level": 0,
-            "xp": 25,
+            "level": 1,
+            "xp": 35,
             "value": 1,
-            "watch_seconds": 300,
+            "watch_seconds": 420,
             "messages": 0,
             "visits": 1,
             "clips": 0,
@@ -9880,6 +9880,20 @@
           },
           {
             "rank": 106,
+            "username": "baeelee_",
+            "display_name": "baeelee_",
+            "level": 1,
+            "xp": 100,
+            "value": 100,
+            "watch_seconds": 1200,
+            "messages": 0,
+            "visits": 4,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
+          },
+          {
+            "rank": 107,
             "username": "sultan_dudayev",
             "display_name": "sultan_dudayev",
             "level": 1,
@@ -9893,7 +9907,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/bcc50598-2a1c-4038-ab8a-3f68c4c865db-profile_image-300x300.png"
           },
           {
-            "rank": 107,
+            "rank": 108,
             "username": "masik_nga",
             "display_name": "masik_nga",
             "level": 0,
@@ -9907,7 +9921,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8fc5c8-d2e5-4034-b3b4-d8dff27ef9b6-profile_image-300x300.jpeg"
           },
           {
-            "rank": 108,
+            "rank": 109,
             "username": "sowajkeee123",
             "display_name": "sowajkeee123",
             "level": 0,
@@ -9919,20 +9933,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/998f01ae-def8-11e9-b95c-784f43822e80-profile_image-300x300.png"
-          },
-          {
-            "rank": 109,
-            "username": "baeelee_",
-            "display_name": "baeelee_",
-            "level": 0,
-            "xp": 90,
-            "value": 90,
-            "watch_seconds": 1080,
-            "messages": 0,
-            "visits": 4,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
           },
           {
             "rank": 110,
@@ -12542,6 +12542,20 @@
           },
           {
             "rank": 106,
+            "username": "baeelee_",
+            "display_name": "baeelee_",
+            "level": 1,
+            "xp": 100,
+            "value": 1200,
+            "watch_seconds": 1200,
+            "messages": 0,
+            "visits": 4,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
+          },
+          {
+            "rank": 107,
             "username": "sultan_dudayev",
             "display_name": "sultan_dudayev",
             "level": 1,
@@ -12555,7 +12569,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/bcc50598-2a1c-4038-ab8a-3f68c4c865db-profile_image-300x300.png"
           },
           {
-            "rank": 107,
+            "rank": 108,
             "username": "masik_nga",
             "display_name": "masik_nga",
             "level": 0,
@@ -12569,7 +12583,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9d8fc5c8-d2e5-4034-b3b4-d8dff27ef9b6-profile_image-300x300.jpeg"
           },
           {
-            "rank": 108,
+            "rank": 109,
             "username": "sowajkeee123",
             "display_name": "sowajkeee123",
             "level": 0,
@@ -12581,20 +12595,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/998f01ae-def8-11e9-b95c-784f43822e80-profile_image-300x300.png"
-          },
-          {
-            "rank": 109,
-            "username": "baeelee_",
-            "display_name": "baeelee_",
-            "level": 0,
-            "xp": 90,
-            "value": 1080,
-            "watch_seconds": 1080,
-            "messages": 0,
-            "visits": 4,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
           },
           {
             "rank": 110,
@@ -14438,10 +14438,10 @@
             "rank": 21,
             "username": "baeelee_",
             "display_name": "baeelee_",
-            "level": 0,
-            "xp": 90,
+            "level": 1,
+            "xp": 100,
             "value": 4,
-            "watch_seconds": 1080,
+            "watch_seconds": 1200,
             "messages": 0,
             "visits": 4,
             "clips": 0,
@@ -21724,19 +21724,19 @@
     "baeelee_": {
       "username": "baeelee_",
       "display_name": "baeelee_",
-      "level": 0,
-      "xp": 90,
-      "current_level_xp": 0,
-      "next_level_xp": 100,
-      "xp_to_next": 10,
-      "progress": 0.9,
-      "watch_seconds": 1080,
+      "level": 1,
+      "xp": 100,
+      "current_level_xp": 100,
+      "next_level_xp": 300,
+      "xp_to_next": 200,
+      "progress": 0.0,
+      "watch_seconds": 1200,
       "messages": 0,
       "visits": 4,
       "clips": 0,
       "raids": 0,
-      "last_seen": "2026-11-29T04:56:30.005805+00:00",
-      "last_visit_at": "2026-11-29T04:52:29.128415+00:00",
+      "last_seen": "2026-11-29T05:08:32.348365+00:00",
+      "last_visit_at": "2026-11-29T05:07:32.177179+00:00",
       "is_followed": false,
       "is_subscriber": false,
       "is_banned": false,
