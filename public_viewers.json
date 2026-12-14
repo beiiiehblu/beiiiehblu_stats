@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T19:31:15.194019+00:00",
+  "updated_at": "2026-12-14T19:36:24.215502+00:00",
   "count": 345,
   "leaderboards": {
     "level": [
@@ -1294,6 +1294,20 @@
       },
       {
         "rank": 93,
+        "username": "f_i_r_e_f_0_x",
+        "display_name": "F_I_R_E_F_0_X",
+        "level": 1,
+        "xp": 202,
+        "value": 202,
+        "watch_seconds": 2340,
+        "messages": 7,
+        "visits": 1,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
+      },
+      {
+        "rank": 94,
         "username": "k1d_millergan",
         "display_name": "K1D_MIllERGAN",
         "level": 1,
@@ -1307,7 +1321,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b470226-f5f3-492c-83f3-b63e3c17adaf-profile_image-300x300.png"
       },
       {
-        "rank": 94,
+        "rank": 95,
         "username": "konwx43",
         "display_name": "konwx43",
         "level": 1,
@@ -1319,20 +1333,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": null
-      },
-      {
-        "rank": 95,
-        "username": "f_i_r_e_f_0_x",
-        "display_name": "F_I_R_E_F_0_X",
-        "level": 1,
-        "xp": 182,
-        "value": 182,
-        "watch_seconds": 2100,
-        "messages": 7,
-        "visits": 1,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
       },
       {
         "rank": 96,
@@ -4418,6 +4418,20 @@
       },
       {
         "rank": 92,
+        "username": "f_i_r_e_f_0_x",
+        "display_name": "F_I_R_E_F_0_X",
+        "level": 1,
+        "xp": 202,
+        "value": 2340,
+        "watch_seconds": 2340,
+        "messages": 7,
+        "visits": 1,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
+      },
+      {
+        "rank": 93,
         "username": "k1d_millergan",
         "display_name": "K1D_MIllERGAN",
         "level": 1,
@@ -4431,7 +4445,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b470226-f5f3-492c-83f3-b63e3c17adaf-profile_image-300x300.png"
       },
       {
-        "rank": 93,
+        "rank": 94,
         "username": "konwx43",
         "display_name": "konwx43",
         "level": 1,
@@ -4445,7 +4459,7 @@
         "avatar": null
       },
       {
-        "rank": 94,
+        "rank": 95,
         "username": "dobriycolapepsinosugar",
         "display_name": "dobriycolapepsinosugar",
         "level": 1,
@@ -4457,20 +4471,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ead5c8b2-a4c9-4724-b1dd-9f00b46cbd3d-profile_image-300x300.png"
-      },
-      {
-        "rank": 95,
-        "username": "f_i_r_e_f_0_x",
-        "display_name": "F_I_R_E_F_0_X",
-        "level": 1,
-        "xp": 182,
-        "value": 2100,
-        "watch_seconds": 2100,
-        "messages": 7,
-        "visits": 1,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
       },
       {
         "rank": 96,
@@ -6548,6 +6548,20 @@
       },
       {
         "rank": 22,
+        "username": "f_i_r_e_f_0_x",
+        "display_name": "F_I_R_E_F_0_X",
+        "level": 1,
+        "xp": 202,
+        "value": 7,
+        "watch_seconds": 2340,
+        "messages": 7,
+        "visits": 1,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
+      },
+      {
+        "rank": 23,
         "username": "k1d_millergan",
         "display_name": "K1D_MIllERGAN",
         "level": 1,
@@ -6559,20 +6573,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b470226-f5f3-492c-83f3-b63e3c17adaf-profile_image-300x300.png"
-      },
-      {
-        "rank": 23,
-        "username": "f_i_r_e_f_0_x",
-        "display_name": "F_I_R_E_F_0_X",
-        "level": 1,
-        "xp": 182,
-        "value": 7,
-        "watch_seconds": 2100,
-        "messages": 7,
-        "visits": 1,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
       },
       {
         "rank": 24,
@@ -7768,6 +7768,20 @@
       },
       {
         "rank": 73,
+        "username": "f_i_r_e_f_0_x",
+        "display_name": "F_I_R_E_F_0_X",
+        "level": 1,
+        "xp": 202,
+        "value": 1,
+        "watch_seconds": 2340,
+        "messages": 7,
+        "visits": 1,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
+      },
+      {
+        "rank": 74,
         "username": "k1d_millergan",
         "display_name": "K1D_MIllERGAN",
         "level": 1,
@@ -7781,7 +7795,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b470226-f5f3-492c-83f3-b63e3c17adaf-profile_image-300x300.png"
       },
       {
-        "rank": 74,
+        "rank": 75,
         "username": "konwx43",
         "display_name": "konwx43",
         "level": 1,
@@ -7793,20 +7807,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": null
-      },
-      {
-        "rank": 75,
-        "username": "f_i_r_e_f_0_x",
-        "display_name": "F_I_R_E_F_0_X",
-        "level": 1,
-        "xp": 182,
-        "value": 1,
-        "watch_seconds": 2100,
-        "messages": 7,
-        "visits": 1,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
       },
       {
         "rank": 76,
@@ -9227,9 +9227,9 @@
             "username": "f_i_r_e_f_0_x",
             "display_name": "F_I_R_E_F_0_X",
             "level": 1,
-            "xp": 182,
+            "xp": 202,
             "value": 7,
-            "watch_seconds": 2100,
+            "watch_seconds": 2340,
             "messages": 7,
             "visits": 1,
             "clips": 0,
@@ -11323,6 +11323,20 @@
           },
           {
             "rank": 93,
+            "username": "f_i_r_e_f_0_x",
+            "display_name": "F_I_R_E_F_0_X",
+            "level": 1,
+            "xp": 202,
+            "value": 202,
+            "watch_seconds": 2340,
+            "messages": 7,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
+          },
+          {
+            "rank": 94,
             "username": "k1d_millergan",
             "display_name": "K1D_MIllERGAN",
             "level": 1,
@@ -11336,7 +11350,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b470226-f5f3-492c-83f3-b63e3c17adaf-profile_image-300x300.png"
           },
           {
-            "rank": 94,
+            "rank": 95,
             "username": "konwx43",
             "display_name": "konwx43",
             "level": 1,
@@ -11348,20 +11362,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": null
-          },
-          {
-            "rank": 95,
-            "username": "f_i_r_e_f_0_x",
-            "display_name": "F_I_R_E_F_0_X",
-            "level": 1,
-            "xp": 182,
-            "value": 182,
-            "watch_seconds": 2100,
-            "messages": 7,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
           },
           {
             "rank": 96,
@@ -14447,6 +14447,20 @@
           },
           {
             "rank": 92,
+            "username": "f_i_r_e_f_0_x",
+            "display_name": "F_I_R_E_F_0_X",
+            "level": 1,
+            "xp": 202,
+            "value": 2340,
+            "watch_seconds": 2340,
+            "messages": 7,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
+          },
+          {
+            "rank": 93,
             "username": "k1d_millergan",
             "display_name": "K1D_MIllERGAN",
             "level": 1,
@@ -14460,7 +14474,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b470226-f5f3-492c-83f3-b63e3c17adaf-profile_image-300x300.png"
           },
           {
-            "rank": 93,
+            "rank": 94,
             "username": "konwx43",
             "display_name": "konwx43",
             "level": 1,
@@ -14474,7 +14488,7 @@
             "avatar": null
           },
           {
-            "rank": 94,
+            "rank": 95,
             "username": "dobriycolapepsinosugar",
             "display_name": "dobriycolapepsinosugar",
             "level": 1,
@@ -14486,20 +14500,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ead5c8b2-a4c9-4724-b1dd-9f00b46cbd3d-profile_image-300x300.png"
-          },
-          {
-            "rank": 95,
-            "username": "f_i_r_e_f_0_x",
-            "display_name": "F_I_R_E_F_0_X",
-            "level": 1,
-            "xp": 182,
-            "value": 2100,
-            "watch_seconds": 2100,
-            "messages": 7,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
           },
           {
             "rank": 96,
@@ -16577,6 +16577,20 @@
           },
           {
             "rank": 22,
+            "username": "f_i_r_e_f_0_x",
+            "display_name": "F_I_R_E_F_0_X",
+            "level": 1,
+            "xp": 202,
+            "value": 7,
+            "watch_seconds": 2340,
+            "messages": 7,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
+          },
+          {
+            "rank": 23,
             "username": "k1d_millergan",
             "display_name": "K1D_MIllERGAN",
             "level": 1,
@@ -16588,20 +16602,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b470226-f5f3-492c-83f3-b63e3c17adaf-profile_image-300x300.png"
-          },
-          {
-            "rank": 23,
-            "username": "f_i_r_e_f_0_x",
-            "display_name": "F_I_R_E_F_0_X",
-            "level": 1,
-            "xp": 182,
-            "value": 7,
-            "watch_seconds": 2100,
-            "messages": 7,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
           },
           {
             "rank": 24,
@@ -17797,6 +17797,20 @@
           },
           {
             "rank": 73,
+            "username": "f_i_r_e_f_0_x",
+            "display_name": "F_I_R_E_F_0_X",
+            "level": 1,
+            "xp": 202,
+            "value": 1,
+            "watch_seconds": 2340,
+            "messages": 7,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
+          },
+          {
+            "rank": 74,
             "username": "k1d_millergan",
             "display_name": "K1D_MIllERGAN",
             "level": 1,
@@ -17810,7 +17824,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b470226-f5f3-492c-83f3-b63e3c17adaf-profile_image-300x300.png"
           },
           {
-            "rank": 74,
+            "rank": 75,
             "username": "konwx43",
             "display_name": "konwx43",
             "level": 1,
@@ -17822,20 +17836,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": null
-          },
-          {
-            "rank": 75,
-            "username": "f_i_r_e_f_0_x",
-            "display_name": "F_I_R_E_F_0_X",
-            "level": 1,
-            "xp": 182,
-            "value": 1,
-            "watch_seconds": 2100,
-            "messages": 7,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/538494be-0898-4bf7-bb23-69c4c0b5613e-profile_image-300x300.jpeg"
           },
           {
             "rank": 76,
@@ -22266,17 +22266,17 @@
       "username": "f_i_r_e_f_0_x",
       "display_name": "F_I_R_E_F_0_X",
       "level": 1,
-      "xp": 182,
+      "xp": 202,
       "current_level_xp": 100,
       "next_level_xp": 300,
-      "xp_to_next": 118,
-      "progress": 0.41,
-      "watch_seconds": 2100,
+      "xp_to_next": 98,
+      "progress": 0.51,
+      "watch_seconds": 2340,
       "messages": 7,
       "visits": 1,
       "clips": 0,
       "raids": 0,
-      "last_seen": "2026-12-14T19:30:54.241571+00:00",
+      "last_seen": "2026-12-14T19:34:55.454498+00:00",
       "last_visit_at": "2026-12-14T18:59:47.315459+00:00",
       "is_followed": true,
       "is_subscriber": false,
