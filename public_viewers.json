@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T00:33:39.443058+00:00",
+  "updated_at": "2026-12-14T00:38:47.200325+00:00",
   "count": 336,
   "leaderboards": {
     "level": [
@@ -121,9 +121,9 @@
         "username": "mjkey",
         "display_name": "MjKey",
         "level": 8,
-        "xp": 3671,
-        "value": 3671,
-        "watch_seconds": 43380,
+        "xp": 3696,
+        "value": 3696,
+        "watch_seconds": 43680,
         "messages": 56,
         "visits": 9,
         "clips": 0,
@@ -681,9 +681,9 @@
         "username": "cbuctbetpa_jr",
         "display_name": "cbuctbetpa_jr",
         "level": 3,
-        "xp": 805,
-        "value": 805,
-        "watch_seconds": 9660,
+        "xp": 830,
+        "value": 830,
+        "watch_seconds": 9960,
         "messages": 0,
         "visits": 1,
         "clips": 0,
@@ -1294,6 +1294,20 @@
       },
       {
         "rank": 93,
+        "username": "sandinissta",
+        "display_name": "Sandinissta",
+        "level": 1,
+        "xp": 157,
+        "value": 157,
+        "watch_seconds": 1800,
+        "messages": 7,
+        "visits": 1,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
+      },
+      {
+        "rank": 94,
         "username": "danissimology",
         "display_name": "danissimology",
         "level": 1,
@@ -1307,7 +1321,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f7b42ee6-9e95-4d22-9d4a-27fb5d305441-profile_image-300x300.png"
       },
       {
-        "rank": 94,
+        "rank": 95,
         "username": "1yujin_",
         "display_name": "1yujin_",
         "level": 1,
@@ -1321,7 +1335,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/56391f3f-79a8-4122-98ec-a841dc342064-profile_image-300x300.png"
       },
       {
-        "rank": 95,
+        "rank": 96,
         "username": "antii_haaipponnen",
         "display_name": "antii_haaipponnen",
         "level": 1,
@@ -1335,7 +1349,7 @@
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png"
       },
       {
-        "rank": 96,
+        "rank": 97,
         "username": "igorek2043",
         "display_name": "igorek2043",
         "level": 1,
@@ -1349,7 +1363,7 @@
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/294c98b5-e34d-42cd-a8f0-140b72fba9b0-profile_image-300x300.png"
       },
       {
-        "rank": 97,
+        "rank": 98,
         "username": "s33bboo",
         "display_name": "s33bboo",
         "level": 1,
@@ -1363,7 +1377,7 @@
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/215b7342-def9-11e9-9a66-784f43822e80-profile_image-300x300.png"
       },
       {
-        "rank": 98,
+        "rank": 99,
         "username": "deaths_",
         "display_name": "deaths_",
         "level": 1,
@@ -1377,7 +1391,7 @@
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png"
       },
       {
-        "rank": 99,
+        "rank": 100,
         "username": "ellieebees",
         "display_name": "ellieebees",
         "level": 1,
@@ -1391,7 +1405,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/299d2b0e-bf8f-4a9c-9b50-b413cb7b80eb-profile_image-300x300.png"
       },
       {
-        "rank": 100,
+        "rank": 101,
         "username": "jertixon",
         "display_name": "jertixon",
         "level": 1,
@@ -1405,7 +1419,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/0ca4eb2c-7c6e-4a15-9b38-9a2dff03f347-profile_image-300x300.png"
       },
       {
-        "rank": 101,
+        "rank": 102,
         "username": "vladimirs05",
         "display_name": "vladimirs05",
         "level": 1,
@@ -1417,20 +1431,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ffe556e1-2312-405a-aadb-0199229114fb-profile_image-300x300.jpeg"
-      },
-      {
-        "rank": 102,
-        "username": "sandinissta",
-        "display_name": "Sandinissta",
-        "level": 1,
-        "xp": 130,
-        "value": 130,
-        "watch_seconds": 1500,
-        "messages": 5,
-        "visits": 1,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
       },
       {
         "rank": 103,
@@ -1476,6 +1476,20 @@
       },
       {
         "rank": 106,
+        "username": "k0ti_k",
+        "display_name": "k0ti_k",
+        "level": 1,
+        "xp": 125,
+        "value": 125,
+        "watch_seconds": 1500,
+        "messages": 0,
+        "visits": 2,
+        "clips": 0,
+        "raids": 0,
+        "avatar": null
+      },
+      {
+        "rank": 107,
         "username": "ragnlave",
         "display_name": "Ragnlave",
         "level": 1,
@@ -1489,7 +1503,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dc5f034e-517a-4808-af0a-8aad109fc414-profile_image-300x300.png"
       },
       {
-        "rank": 107,
+        "rank": 108,
         "username": "baeelee_",
         "display_name": "baeelee_",
         "level": 1,
@@ -1503,7 +1517,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
       },
       {
-        "rank": 108,
+        "rank": 109,
         "username": "dxatz83",
         "display_name": "dxatz83",
         "level": 1,
@@ -1515,20 +1529,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a6a20c55-9eb3-4ea5-9c7b-429b2282890f-profile_image-300x300.png"
-      },
-      {
-        "rank": 109,
-        "username": "k0ti_k",
-        "display_name": "k0ti_k",
-        "level": 1,
-        "xp": 120,
-        "value": 120,
-        "watch_seconds": 1440,
-        "messages": 0,
-        "visits": 2,
-        "clips": 0,
-        "raids": 0,
-        "avatar": null
       },
       {
         "rank": 110,
@@ -3119,9 +3119,9 @@
         "username": "mjkey",
         "display_name": "MjKey",
         "level": 8,
-        "xp": 3671,
-        "value": 43380,
-        "watch_seconds": 43380,
+        "xp": 3696,
+        "value": 43680,
+        "watch_seconds": 43680,
         "messages": 56,
         "visits": 9,
         "clips": 0,
@@ -3679,9 +3679,9 @@
         "username": "cbuctbetpa_jr",
         "display_name": "cbuctbetpa_jr",
         "level": 3,
-        "xp": 805,
-        "value": 9660,
-        "watch_seconds": 9660,
+        "xp": 830,
+        "value": 9960,
+        "watch_seconds": 9960,
         "messages": 0,
         "visits": 1,
         "clips": 0,
@@ -4292,6 +4292,20 @@
       },
       {
         "rank": 93,
+        "username": "sandinissta",
+        "display_name": "Sandinissta",
+        "level": 1,
+        "xp": 157,
+        "value": 1800,
+        "watch_seconds": 1800,
+        "messages": 7,
+        "visits": 1,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
+      },
+      {
+        "rank": 94,
         "username": "danissimology",
         "display_name": "danissimology",
         "level": 1,
@@ -4305,7 +4319,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f7b42ee6-9e95-4d22-9d4a-27fb5d305441-profile_image-300x300.png"
       },
       {
-        "rank": 94,
+        "rank": 95,
         "username": "1yujin_",
         "display_name": "1yujin_",
         "level": 1,
@@ -4319,7 +4333,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/56391f3f-79a8-4122-98ec-a841dc342064-profile_image-300x300.png"
       },
       {
-        "rank": 95,
+        "rank": 96,
         "username": "antii_haaipponnen",
         "display_name": "antii_haaipponnen",
         "level": 1,
@@ -4333,7 +4347,7 @@
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png"
       },
       {
-        "rank": 96,
+        "rank": 97,
         "username": "igorek2043",
         "display_name": "igorek2043",
         "level": 1,
@@ -4347,7 +4361,7 @@
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/294c98b5-e34d-42cd-a8f0-140b72fba9b0-profile_image-300x300.png"
       },
       {
-        "rank": 97,
+        "rank": 98,
         "username": "s33bboo",
         "display_name": "s33bboo",
         "level": 1,
@@ -4361,7 +4375,7 @@
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/215b7342-def9-11e9-9a66-784f43822e80-profile_image-300x300.png"
       },
       {
-        "rank": 98,
+        "rank": 99,
         "username": "deaths_",
         "display_name": "deaths_",
         "level": 1,
@@ -4375,7 +4389,7 @@
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png"
       },
       {
-        "rank": 99,
+        "rank": 100,
         "username": "ellieebees",
         "display_name": "ellieebees",
         "level": 1,
@@ -4389,7 +4403,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/299d2b0e-bf8f-4a9c-9b50-b413cb7b80eb-profile_image-300x300.png"
       },
       {
-        "rank": 100,
+        "rank": 101,
         "username": "jertixon",
         "display_name": "jertixon",
         "level": 1,
@@ -4403,7 +4417,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/0ca4eb2c-7c6e-4a15-9b38-9a2dff03f347-profile_image-300x300.png"
       },
       {
-        "rank": 101,
+        "rank": 102,
         "username": "vladimirs05",
         "display_name": "vladimirs05",
         "level": 1,
@@ -4417,7 +4431,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ffe556e1-2312-405a-aadb-0199229114fb-profile_image-300x300.jpeg"
       },
       {
-        "rank": 102,
+        "rank": 103,
         "username": "the_ambro5ia",
         "display_name": "the_Ambro5ia",
         "level": 1,
@@ -4429,20 +4443,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/94d3bf07-858b-4934-a2f9-ec01adb199b2-profile_image-300x300.png"
-      },
-      {
-        "rank": 103,
-        "username": "sandinissta",
-        "display_name": "Sandinissta",
-        "level": 1,
-        "xp": 130,
-        "value": 1500,
-        "watch_seconds": 1500,
-        "messages": 5,
-        "visits": 1,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
       },
       {
         "rank": 104,
@@ -4474,6 +4474,20 @@
       },
       {
         "rank": 106,
+        "username": "k0ti_k",
+        "display_name": "k0ti_k",
+        "level": 1,
+        "xp": 125,
+        "value": 1500,
+        "watch_seconds": 1500,
+        "messages": 0,
+        "visits": 2,
+        "clips": 0,
+        "raids": 0,
+        "avatar": null
+      },
+      {
+        "rank": 107,
         "username": "ragnlave",
         "display_name": "Ragnlave",
         "level": 1,
@@ -4487,7 +4501,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dc5f034e-517a-4808-af0a-8aad109fc414-profile_image-300x300.png"
       },
       {
-        "rank": 107,
+        "rank": 108,
         "username": "baeelee_",
         "display_name": "baeelee_",
         "level": 1,
@@ -4501,7 +4515,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
       },
       {
-        "rank": 108,
+        "rank": 109,
         "username": "dxatz83",
         "display_name": "dxatz83",
         "level": 1,
@@ -4513,20 +4527,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a6a20c55-9eb3-4ea5-9c7b-429b2282890f-profile_image-300x300.png"
-      },
-      {
-        "rank": 109,
-        "username": "k0ti_k",
-        "display_name": "k0ti_k",
-        "level": 1,
-        "xp": 120,
-        "value": 1440,
-        "watch_seconds": 1440,
-        "messages": 0,
-        "visits": 2,
-        "clips": 0,
-        "raids": 0,
-        "avatar": null
       },
       {
         "rank": 110,
@@ -6089,9 +6089,9 @@
         "username": "mjkey",
         "display_name": "MjKey",
         "level": 8,
-        "xp": 3671,
+        "xp": 3696,
         "value": 56,
-        "watch_seconds": 43380,
+        "watch_seconds": 43680,
         "messages": 56,
         "visits": 9,
         "clips": 0,
@@ -6254,6 +6254,20 @@
       },
       {
         "rank": 21,
+        "username": "sandinissta",
+        "display_name": "Sandinissta",
+        "level": 1,
+        "xp": 157,
+        "value": 7,
+        "watch_seconds": 1800,
+        "messages": 7,
+        "visits": 1,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
+      },
+      {
+        "rank": 22,
         "username": "brbrpatapimistictok",
         "display_name": "brbrpatapimistictok",
         "level": 1,
@@ -6265,20 +6279,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/75305d54-c7cc-40d1-bb9c-91fbe85943c7-profile_image-300x300.png"
-      },
-      {
-        "rank": 22,
-        "username": "sandinissta",
-        "display_name": "Sandinissta",
-        "level": 1,
-        "xp": 130,
-        "value": 5,
-        "watch_seconds": 1500,
-        "messages": 5,
-        "visits": 1,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
       },
       {
         "rank": 23,
@@ -6553,9 +6553,9 @@
         "username": "mjkey",
         "display_name": "MjKey",
         "level": 8,
-        "xp": 3671,
+        "xp": 3696,
         "value": 9,
-        "watch_seconds": 43380,
+        "watch_seconds": 43680,
         "messages": 56,
         "visits": 9,
         "clips": 0,
@@ -6973,9 +6973,9 @@
         "username": "k0ti_k",
         "display_name": "k0ti_k",
         "level": 1,
-        "xp": 120,
+        "xp": 125,
         "value": 2,
-        "watch_seconds": 1440,
+        "watch_seconds": 1500,
         "messages": 0,
         "visits": 2,
         "clips": 0,
@@ -7225,9 +7225,9 @@
         "username": "cbuctbetpa_jr",
         "display_name": "cbuctbetpa_jr",
         "level": 3,
-        "xp": 805,
+        "xp": 830,
         "value": 1,
-        "watch_seconds": 9660,
+        "watch_seconds": 9960,
         "messages": 0,
         "visits": 1,
         "clips": 0,
@@ -7421,10 +7421,10 @@
         "username": "sandinissta",
         "display_name": "Sandinissta",
         "level": 1,
-        "xp": 130,
+        "xp": 157,
         "value": 1,
-        "watch_seconds": 1500,
-        "messages": 5,
+        "watch_seconds": 1800,
+        "messages": 7,
         "visits": 1,
         "clips": 0,
         "raids": 0,
@@ -8411,9 +8411,9 @@
             "username": "cbuctbetpa_jr",
             "display_name": "cbuctbetpa_jr",
             "level": 3,
-            "xp": 805,
-            "value": 805,
-            "watch_seconds": 9660,
+            "xp": 830,
+            "value": 830,
+            "watch_seconds": 9960,
             "messages": 0,
             "visits": 1,
             "clips": 0,
@@ -8425,9 +8425,9 @@
             "username": "mjkey",
             "display_name": "MjKey",
             "level": 8,
-            "xp": 539,
-            "value": 539,
-            "watch_seconds": 6120,
+            "xp": 564,
+            "value": 564,
+            "watch_seconds": 6420,
             "messages": 29,
             "visits": 1,
             "clips": 0,
@@ -8439,10 +8439,10 @@
             "username": "sandinissta",
             "display_name": "Sandinissta",
             "level": 1,
-            "xp": 130,
-            "value": 130,
-            "watch_seconds": 1500,
-            "messages": 5,
+            "xp": 157,
+            "value": 157,
+            "watch_seconds": 1800,
+            "messages": 7,
             "visits": 1,
             "clips": 0,
             "raids": 0,
@@ -8539,9 +8539,9 @@
             "username": "cbuctbetpa_jr",
             "display_name": "cbuctbetpa_jr",
             "level": 3,
-            "xp": 805,
-            "value": 9660,
-            "watch_seconds": 9660,
+            "xp": 830,
+            "value": 9960,
+            "watch_seconds": 9960,
             "messages": 0,
             "visits": 1,
             "clips": 0,
@@ -8567,9 +8567,9 @@
             "username": "mjkey",
             "display_name": "MjKey",
             "level": 8,
-            "xp": 539,
-            "value": 6120,
-            "watch_seconds": 6120,
+            "xp": 564,
+            "value": 6420,
+            "watch_seconds": 6420,
             "messages": 29,
             "visits": 1,
             "clips": 0,
@@ -8581,10 +8581,10 @@
             "username": "sandinissta",
             "display_name": "Sandinissta",
             "level": 1,
-            "xp": 130,
-            "value": 1500,
-            "watch_seconds": 1500,
-            "messages": 5,
+            "xp": 157,
+            "value": 1800,
+            "watch_seconds": 1800,
+            "messages": 7,
             "visits": 1,
             "clips": 0,
             "raids": 0,
@@ -8662,17 +8662,17 @@
           },
           {
             "rank": 10,
-            "username": "sti4ch5",
-            "display_name": "sti4ch5",
-            "level": 21,
-            "xp": 20,
-            "value": 120,
-            "watch_seconds": 120,
+            "username": "k0ti_k",
+            "display_name": "k0ti_k",
+            "level": 1,
+            "xp": 15,
+            "value": 180,
+            "watch_seconds": 180,
             "messages": 0,
             "visits": 1,
             "clips": 0,
             "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/0bc5c994-25d3-4cac-ac71-632524635444-profile_image-300x300.png"
+            "avatar": null
           }
         ],
         "messages": [
@@ -8695,9 +8695,9 @@
             "username": "mjkey",
             "display_name": "MjKey",
             "level": 8,
-            "xp": 539,
+            "xp": 564,
             "value": 29,
-            "watch_seconds": 6120,
+            "watch_seconds": 6420,
             "messages": 29,
             "visits": 1,
             "clips": 0,
@@ -8709,10 +8709,10 @@
             "username": "sandinissta",
             "display_name": "Sandinissta",
             "level": 1,
-            "xp": 130,
-            "value": 5,
-            "watch_seconds": 1500,
-            "messages": 5,
+            "xp": 157,
+            "value": 7,
+            "watch_seconds": 1800,
+            "messages": 7,
             "visits": 1,
             "clips": 0,
             "raids": 0,
@@ -8795,9 +8795,9 @@
             "username": "mjkey",
             "display_name": "MjKey",
             "level": 8,
-            "xp": 539,
+            "xp": 564,
             "value": 1,
-            "watch_seconds": 6120,
+            "watch_seconds": 6420,
             "messages": 29,
             "visits": 1,
             "clips": 0,
@@ -8879,9 +8879,9 @@
             "username": "k0ti_k",
             "display_name": "k0ti_k",
             "level": 1,
-            "xp": 10,
+            "xp": 15,
             "value": 1,
-            "watch_seconds": 120,
+            "watch_seconds": 180,
             "messages": 0,
             "visits": 1,
             "clips": 0,
@@ -9039,6 +9039,20 @@
           },
           {
             "rank": 9,
+            "username": "cbuctbetpa_jr",
+            "display_name": "cbuctbetpa_jr",
+            "level": 3,
+            "xp": 830,
+            "value": 830,
+            "watch_seconds": 9960,
+            "messages": 0,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": null
+          },
+          {
+            "rank": 10,
             "username": "lexxkprod",
             "display_name": "lexxkprod",
             "level": 4,
@@ -9050,20 +9064,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/998f01ae-def8-11e9-b95c-784f43822e80-profile_image-300x300.png"
-          },
-          {
-            "rank": 10,
-            "username": "cbuctbetpa_jr",
-            "display_name": "cbuctbetpa_jr",
-            "level": 3,
-            "xp": 805,
-            "value": 805,
-            "watch_seconds": 9660,
-            "messages": 0,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": null
           }
         ],
         "watchtime": [
@@ -9181,6 +9181,20 @@
           },
           {
             "rank": 9,
+            "username": "cbuctbetpa_jr",
+            "display_name": "cbuctbetpa_jr",
+            "level": 3,
+            "xp": 830,
+            "value": 9960,
+            "watch_seconds": 9960,
+            "messages": 0,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": null
+          },
+          {
+            "rank": 10,
             "username": "lexxkprod",
             "display_name": "lexxkprod",
             "level": 4,
@@ -9192,20 +9206,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/998f01ae-def8-11e9-b95c-784f43822e80-profile_image-300x300.png"
-          },
-          {
-            "rank": 10,
-            "username": "cbuctbetpa_jr",
-            "display_name": "cbuctbetpa_jr",
-            "level": 3,
-            "xp": 805,
-            "value": 9660,
-            "watch_seconds": 9660,
-            "messages": 0,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": null
           }
         ],
         "messages": [
@@ -9256,9 +9256,9 @@
             "username": "mjkey",
             "display_name": "MjKey",
             "level": 8,
-            "xp": 642,
+            "xp": 667,
             "value": 42,
-            "watch_seconds": 7200,
+            "watch_seconds": 7500,
             "messages": 42,
             "visits": 3,
             "clips": 0,
@@ -9323,6 +9323,20 @@
           },
           {
             "rank": 9,
+            "username": "sandinissta",
+            "display_name": "Sandinissta",
+            "level": 1,
+            "xp": 157,
+            "value": 7,
+            "watch_seconds": 1800,
+            "messages": 7,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
+          },
+          {
+            "rank": 10,
             "username": "ghostik_220612",
             "display_name": "ghostik_220612",
             "level": 0,
@@ -9334,20 +9348,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/28113136-ffaa-4dc1-9614-8f3e1337eeb4-profile_image-300x300.jpeg"
-          },
-          {
-            "rank": 10,
-            "username": "sandinissta",
-            "display_name": "Sandinissta",
-            "level": 1,
-            "xp": 130,
-            "value": 5,
-            "watch_seconds": 1500,
-            "messages": 5,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
           }
         ],
         "visits": [
@@ -9454,9 +9454,9 @@
             "username": "mjkey",
             "display_name": "MjKey",
             "level": 8,
-            "xp": 642,
+            "xp": 667,
             "value": 3,
-            "watch_seconds": 7200,
+            "watch_seconds": 7500,
             "messages": 42,
             "visits": 3,
             "clips": 0,
@@ -9660,9 +9660,9 @@
             "username": "mjkey",
             "display_name": "MjKey",
             "level": 8,
-            "xp": 3671,
-            "value": 3671,
-            "watch_seconds": 43380,
+            "xp": 3696,
+            "value": 3696,
+            "watch_seconds": 43680,
             "messages": 56,
             "visits": 9,
             "clips": 0,
@@ -10220,9 +10220,9 @@
             "username": "cbuctbetpa_jr",
             "display_name": "cbuctbetpa_jr",
             "level": 3,
-            "xp": 805,
-            "value": 805,
-            "watch_seconds": 9660,
+            "xp": 830,
+            "value": 830,
+            "watch_seconds": 9960,
             "messages": 0,
             "visits": 1,
             "clips": 0,
@@ -10833,6 +10833,20 @@
           },
           {
             "rank": 93,
+            "username": "sandinissta",
+            "display_name": "Sandinissta",
+            "level": 1,
+            "xp": 157,
+            "value": 157,
+            "watch_seconds": 1800,
+            "messages": 7,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
+          },
+          {
+            "rank": 94,
             "username": "danissimology",
             "display_name": "danissimology",
             "level": 1,
@@ -10846,7 +10860,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f7b42ee6-9e95-4d22-9d4a-27fb5d305441-profile_image-300x300.png"
           },
           {
-            "rank": 94,
+            "rank": 95,
             "username": "1yujin_",
             "display_name": "1yujin_",
             "level": 1,
@@ -10860,7 +10874,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/56391f3f-79a8-4122-98ec-a841dc342064-profile_image-300x300.png"
           },
           {
-            "rank": 95,
+            "rank": 96,
             "username": "antii_haaipponnen",
             "display_name": "antii_haaipponnen",
             "level": 1,
@@ -10874,7 +10888,7 @@
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png"
           },
           {
-            "rank": 96,
+            "rank": 97,
             "username": "igorek2043",
             "display_name": "igorek2043",
             "level": 1,
@@ -10888,7 +10902,7 @@
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/294c98b5-e34d-42cd-a8f0-140b72fba9b0-profile_image-300x300.png"
           },
           {
-            "rank": 97,
+            "rank": 98,
             "username": "s33bboo",
             "display_name": "s33bboo",
             "level": 1,
@@ -10902,7 +10916,7 @@
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/215b7342-def9-11e9-9a66-784f43822e80-profile_image-300x300.png"
           },
           {
-            "rank": 98,
+            "rank": 99,
             "username": "deaths_",
             "display_name": "deaths_",
             "level": 1,
@@ -10916,7 +10930,7 @@
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png"
           },
           {
-            "rank": 99,
+            "rank": 100,
             "username": "ellieebees",
             "display_name": "ellieebees",
             "level": 1,
@@ -10930,7 +10944,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/299d2b0e-bf8f-4a9c-9b50-b413cb7b80eb-profile_image-300x300.png"
           },
           {
-            "rank": 100,
+            "rank": 101,
             "username": "jertixon",
             "display_name": "jertixon",
             "level": 1,
@@ -10944,7 +10958,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/0ca4eb2c-7c6e-4a15-9b38-9a2dff03f347-profile_image-300x300.png"
           },
           {
-            "rank": 101,
+            "rank": 102,
             "username": "vladimirs05",
             "display_name": "vladimirs05",
             "level": 1,
@@ -10956,20 +10970,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ffe556e1-2312-405a-aadb-0199229114fb-profile_image-300x300.jpeg"
-          },
-          {
-            "rank": 102,
-            "username": "sandinissta",
-            "display_name": "Sandinissta",
-            "level": 1,
-            "xp": 130,
-            "value": 130,
-            "watch_seconds": 1500,
-            "messages": 5,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
           },
           {
             "rank": 103,
@@ -11015,6 +11015,20 @@
           },
           {
             "rank": 106,
+            "username": "k0ti_k",
+            "display_name": "k0ti_k",
+            "level": 1,
+            "xp": 125,
+            "value": 125,
+            "watch_seconds": 1500,
+            "messages": 0,
+            "visits": 2,
+            "clips": 0,
+            "raids": 0,
+            "avatar": null
+          },
+          {
+            "rank": 107,
             "username": "ragnlave",
             "display_name": "Ragnlave",
             "level": 1,
@@ -11028,7 +11042,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dc5f034e-517a-4808-af0a-8aad109fc414-profile_image-300x300.png"
           },
           {
-            "rank": 107,
+            "rank": 108,
             "username": "baeelee_",
             "display_name": "baeelee_",
             "level": 1,
@@ -11042,7 +11056,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
           },
           {
-            "rank": 108,
+            "rank": 109,
             "username": "dxatz83",
             "display_name": "dxatz83",
             "level": 1,
@@ -11054,20 +11068,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a6a20c55-9eb3-4ea5-9c7b-429b2282890f-profile_image-300x300.png"
-          },
-          {
-            "rank": 109,
-            "username": "k0ti_k",
-            "display_name": "k0ti_k",
-            "level": 1,
-            "xp": 120,
-            "value": 120,
-            "watch_seconds": 1440,
-            "messages": 0,
-            "visits": 2,
-            "clips": 0,
-            "raids": 0,
-            "avatar": null
           },
           {
             "rank": 110,
@@ -12658,9 +12658,9 @@
             "username": "mjkey",
             "display_name": "MjKey",
             "level": 8,
-            "xp": 3671,
-            "value": 43380,
-            "watch_seconds": 43380,
+            "xp": 3696,
+            "value": 43680,
+            "watch_seconds": 43680,
             "messages": 56,
             "visits": 9,
             "clips": 0,
@@ -13218,9 +13218,9 @@
             "username": "cbuctbetpa_jr",
             "display_name": "cbuctbetpa_jr",
             "level": 3,
-            "xp": 805,
-            "value": 9660,
-            "watch_seconds": 9660,
+            "xp": 830,
+            "value": 9960,
+            "watch_seconds": 9960,
             "messages": 0,
             "visits": 1,
             "clips": 0,
@@ -13831,6 +13831,20 @@
           },
           {
             "rank": 93,
+            "username": "sandinissta",
+            "display_name": "Sandinissta",
+            "level": 1,
+            "xp": 157,
+            "value": 1800,
+            "watch_seconds": 1800,
+            "messages": 7,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
+          },
+          {
+            "rank": 94,
             "username": "danissimology",
             "display_name": "danissimology",
             "level": 1,
@@ -13844,7 +13858,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f7b42ee6-9e95-4d22-9d4a-27fb5d305441-profile_image-300x300.png"
           },
           {
-            "rank": 94,
+            "rank": 95,
             "username": "1yujin_",
             "display_name": "1yujin_",
             "level": 1,
@@ -13858,7 +13872,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/56391f3f-79a8-4122-98ec-a841dc342064-profile_image-300x300.png"
           },
           {
-            "rank": 95,
+            "rank": 96,
             "username": "antii_haaipponnen",
             "display_name": "antii_haaipponnen",
             "level": 1,
@@ -13872,7 +13886,7 @@
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png"
           },
           {
-            "rank": 96,
+            "rank": 97,
             "username": "igorek2043",
             "display_name": "igorek2043",
             "level": 1,
@@ -13886,7 +13900,7 @@
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/294c98b5-e34d-42cd-a8f0-140b72fba9b0-profile_image-300x300.png"
           },
           {
-            "rank": 97,
+            "rank": 98,
             "username": "s33bboo",
             "display_name": "s33bboo",
             "level": 1,
@@ -13900,7 +13914,7 @@
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/215b7342-def9-11e9-9a66-784f43822e80-profile_image-300x300.png"
           },
           {
-            "rank": 98,
+            "rank": 99,
             "username": "deaths_",
             "display_name": "deaths_",
             "level": 1,
@@ -13914,7 +13928,7 @@
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png"
           },
           {
-            "rank": 99,
+            "rank": 100,
             "username": "ellieebees",
             "display_name": "ellieebees",
             "level": 1,
@@ -13928,7 +13942,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/299d2b0e-bf8f-4a9c-9b50-b413cb7b80eb-profile_image-300x300.png"
           },
           {
-            "rank": 100,
+            "rank": 101,
             "username": "jertixon",
             "display_name": "jertixon",
             "level": 1,
@@ -13942,7 +13956,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/0ca4eb2c-7c6e-4a15-9b38-9a2dff03f347-profile_image-300x300.png"
           },
           {
-            "rank": 101,
+            "rank": 102,
             "username": "vladimirs05",
             "display_name": "vladimirs05",
             "level": 1,
@@ -13956,7 +13970,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ffe556e1-2312-405a-aadb-0199229114fb-profile_image-300x300.jpeg"
           },
           {
-            "rank": 102,
+            "rank": 103,
             "username": "the_ambro5ia",
             "display_name": "the_Ambro5ia",
             "level": 1,
@@ -13968,20 +13982,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/94d3bf07-858b-4934-a2f9-ec01adb199b2-profile_image-300x300.png"
-          },
-          {
-            "rank": 103,
-            "username": "sandinissta",
-            "display_name": "Sandinissta",
-            "level": 1,
-            "xp": 130,
-            "value": 1500,
-            "watch_seconds": 1500,
-            "messages": 5,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
           },
           {
             "rank": 104,
@@ -14013,6 +14013,20 @@
           },
           {
             "rank": 106,
+            "username": "k0ti_k",
+            "display_name": "k0ti_k",
+            "level": 1,
+            "xp": 125,
+            "value": 1500,
+            "watch_seconds": 1500,
+            "messages": 0,
+            "visits": 2,
+            "clips": 0,
+            "raids": 0,
+            "avatar": null
+          },
+          {
+            "rank": 107,
             "username": "ragnlave",
             "display_name": "Ragnlave",
             "level": 1,
@@ -14026,7 +14040,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/dc5f034e-517a-4808-af0a-8aad109fc414-profile_image-300x300.png"
           },
           {
-            "rank": 107,
+            "rank": 108,
             "username": "baeelee_",
             "display_name": "baeelee_",
             "level": 1,
@@ -14040,7 +14054,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/cffa9a76-01dc-45ed-aecc-5b16adcec944-profile_image-300x300.png"
           },
           {
-            "rank": 108,
+            "rank": 109,
             "username": "dxatz83",
             "display_name": "dxatz83",
             "level": 1,
@@ -14052,20 +14066,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/a6a20c55-9eb3-4ea5-9c7b-429b2282890f-profile_image-300x300.png"
-          },
-          {
-            "rank": 109,
-            "username": "k0ti_k",
-            "display_name": "k0ti_k",
-            "level": 1,
-            "xp": 120,
-            "value": 1440,
-            "watch_seconds": 1440,
-            "messages": 0,
-            "visits": 2,
-            "clips": 0,
-            "raids": 0,
-            "avatar": null
           },
           {
             "rank": 110,
@@ -15628,9 +15628,9 @@
             "username": "mjkey",
             "display_name": "MjKey",
             "level": 8,
-            "xp": 3671,
+            "xp": 3696,
             "value": 56,
-            "watch_seconds": 43380,
+            "watch_seconds": 43680,
             "messages": 56,
             "visits": 9,
             "clips": 0,
@@ -15793,6 +15793,20 @@
           },
           {
             "rank": 21,
+            "username": "sandinissta",
+            "display_name": "Sandinissta",
+            "level": 1,
+            "xp": 157,
+            "value": 7,
+            "watch_seconds": 1800,
+            "messages": 7,
+            "visits": 1,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
+          },
+          {
+            "rank": 22,
             "username": "brbrpatapimistictok",
             "display_name": "brbrpatapimistictok",
             "level": 1,
@@ -15804,20 +15818,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/75305d54-c7cc-40d1-bb9c-91fbe85943c7-profile_image-300x300.png"
-          },
-          {
-            "rank": 22,
-            "username": "sandinissta",
-            "display_name": "Sandinissta",
-            "level": 1,
-            "xp": 130,
-            "value": 5,
-            "watch_seconds": 1500,
-            "messages": 5,
-            "visits": 1,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d4c0656-dc14-44f5-8356-2e50747b9349-profile_image-300x300.png"
           },
           {
             "rank": 23,
@@ -16092,9 +16092,9 @@
             "username": "mjkey",
             "display_name": "MjKey",
             "level": 8,
-            "xp": 3671,
+            "xp": 3696,
             "value": 9,
-            "watch_seconds": 43380,
+            "watch_seconds": 43680,
             "messages": 56,
             "visits": 9,
             "clips": 0,
@@ -16512,9 +16512,9 @@
             "username": "k0ti_k",
             "display_name": "k0ti_k",
             "level": 1,
-            "xp": 120,
+            "xp": 125,
             "value": 2,
-            "watch_seconds": 1440,
+            "watch_seconds": 1500,
             "messages": 0,
             "visits": 2,
             "clips": 0,
@@ -16764,9 +16764,9 @@
             "username": "cbuctbetpa_jr",
             "display_name": "cbuctbetpa_jr",
             "level": 3,
-            "xp": 805,
+            "xp": 830,
             "value": 1,
-            "watch_seconds": 9660,
+            "watch_seconds": 9960,
             "messages": 0,
             "visits": 1,
             "clips": 0,
@@ -16960,10 +16960,10 @@
             "username": "sandinissta",
             "display_name": "Sandinissta",
             "level": 1,
-            "xp": 130,
+            "xp": 157,
             "value": 1,
-            "watch_seconds": 1500,
-            "messages": 5,
+            "watch_seconds": 1800,
+            "messages": 7,
             "visits": 1,
             "clips": 0,
             "raids": 0,
@@ -18318,17 +18318,17 @@
       "username": "mjkey",
       "display_name": "MjKey",
       "level": 8,
-      "xp": 3671,
+      "xp": 3696,
       "current_level_xp": 3600,
       "next_level_xp": 4500,
-      "xp_to_next": 829,
-      "progress": 0.07888888888888888,
-      "watch_seconds": 43380,
+      "xp_to_next": 804,
+      "progress": 0.10666666666666667,
+      "watch_seconds": 43680,
       "messages": 56,
       "visits": 9,
       "clips": 0,
       "raids": 0,
-      "last_seen": "2026-12-14T00:33:25.960527+00:00",
+      "last_seen": "2026-12-14T00:38:27.796914+00:00",
       "last_visit_at": "2026-12-13T22:51:51.086483+00:00",
       "is_followed": true,
       "is_subscriber": false,
@@ -25710,18 +25710,18 @@
       "username": "k0ti_k",
       "display_name": "k0ti_k",
       "level": 1,
-      "xp": 120,
+      "xp": 125,
       "current_level_xp": 100,
       "next_level_xp": 300,
-      "xp_to_next": 180,
-      "progress": 0.1,
-      "watch_seconds": 1440,
+      "xp_to_next": 175,
+      "progress": 0.125,
+      "watch_seconds": 1500,
       "messages": 0,
       "visits": 2,
       "clips": 0,
       "raids": 0,
-      "last_seen": "2026-12-14T00:17:19.953904+00:00",
-      "last_visit_at": "2026-12-14T00:16:19.480993+00:00",
+      "last_seen": "2026-12-14T00:38:27.791994+00:00",
+      "last_visit_at": "2026-12-14T00:38:27.791959+00:00",
       "is_followed": false,
       "is_subscriber": false,
       "is_banned": false,
@@ -25950,17 +25950,17 @@
       "username": "cbuctbetpa_jr",
       "display_name": "cbuctbetpa_jr",
       "level": 3,
-      "xp": 805,
+      "xp": 830,
       "current_level_xp": 600,
       "next_level_xp": 1000,
-      "xp_to_next": 195,
-      "progress": 0.5125,
-      "watch_seconds": 9660,
+      "xp_to_next": 170,
+      "progress": 0.575,
+      "watch_seconds": 9960,
       "messages": 0,
       "visits": 1,
       "clips": 0,
       "raids": 0,
-      "last_seen": "2026-12-14T00:33:25.960624+00:00",
+      "last_seen": "2026-12-14T00:38:27.791922+00:00",
       "last_visit_at": "2026-12-13T21:52:31.331355+00:00",
       "is_followed": false,
       "is_subscriber": false,
@@ -25974,17 +25974,17 @@
       "username": "sandinissta",
       "display_name": "Sandinissta",
       "level": 1,
-      "xp": 130,
+      "xp": 157,
       "current_level_xp": 100,
       "next_level_xp": 300,
-      "xp_to_next": 170,
-      "progress": 0.15,
-      "watch_seconds": 1500,
-      "messages": 5,
+      "xp_to_next": 143,
+      "progress": 0.285,
+      "watch_seconds": 1800,
+      "messages": 7,
       "visits": 1,
       "clips": 0,
       "raids": 0,
-      "last_seen": "2026-12-14T00:33:25.960590+00:00",
+      "last_seen": "2026-12-14T00:38:27.791855+00:00",
       "last_visit_at": "2026-12-14T00:09:17.383417+00:00",
       "is_followed": false,
       "is_subscriber": false,
