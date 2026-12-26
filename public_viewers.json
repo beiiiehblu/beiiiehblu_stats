@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T01:35:20.865220+00:00",
+  "updated_at": "2026-12-26T02:05:01.593889+00:00",
   "count": 357,
   "leaderboards": {
     "level": [
@@ -19976,7 +19976,7 @@
       "last_seen": "2026-11-14T14:07:02.088086+00:00",
       "last_visit_at": "2026-11-14T14:06:01.837397+00:00",
       "is_followed": true,
-      "is_subscriber": false,
+      "is_subscriber": true,
       "is_moderator": true,
       "is_vip": false,
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/07c50fa5-c608-4245-89c7-467bc64f0a17-profile_image-300x300.png"
@@ -19998,7 +19998,7 @@
       "last_seen": "2026-08-16T11:24:04.038500+00:00",
       "last_visit_at": null,
       "is_followed": true,
-      "is_subscriber": false,
+      "is_subscriber": true,
       "is_moderator": true,
       "is_vip": false,
       "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png"
@@ -20020,7 +20020,7 @@
       "last_seen": "2026-12-14T08:19:02.226154+00:00",
       "last_visit_at": "2026-12-14T07:37:47.679630+00:00",
       "is_followed": true,
-      "is_subscriber": true,
+      "is_subscriber": false,
       "is_moderator": false,
       "is_vip": true,
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/0b64ade1add51959-profile_image-300x300.jpeg"
@@ -20328,7 +20328,7 @@
       "last_seen": "2026-12-24T22:34:09.384037+00:00",
       "last_visit_at": "2026-12-24T20:56:48.957741+00:00",
       "is_followed": true,
-      "is_subscriber": false,
+      "is_subscriber": true,
       "is_moderator": false,
       "is_vip": true,
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/24e9db02-f831-4c08-8231-628e7d5a59d3-profile_image-300x300.png"
@@ -21384,7 +21384,7 @@
       "last_seen": "2026-12-25T17:36:48.212593+00:00",
       "last_visit_at": "2026-12-25T16:51:38.666483+00:00",
       "is_followed": true,
-      "is_subscriber": false,
+      "is_subscriber": true,
       "is_moderator": false,
       "is_vip": true,
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8855a12d-ce6a-4373-9aae-fb38d27d87b9-profile_image-300x300.png"
@@ -24552,7 +24552,7 @@
       "last_seen": "2026-08-20T03:11:44.165529+00:00",
       "last_visit_at": "2026-08-20T03:10:43.940410+00:00",
       "is_followed": true,
-      "is_subscriber": true,
+      "is_subscriber": false,
       "is_moderator": false,
       "is_vip": false,
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1de79abd-c67d-4703-8168-195a6f670bff-profile_image-300x300.png"
@@ -26400,7 +26400,7 @@
       "last_seen": "2026-10-26T06:49:21.043431+00:00",
       "last_visit_at": "2026-10-26T06:11:14.737532+00:00",
       "is_followed": true,
-      "is_subscriber": false,
+      "is_subscriber": true,
       "is_moderator": false,
       "is_vip": false,
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b470226-f5f3-492c-83f3-b63e3c17adaf-profile_image-300x300.png"
@@ -26532,7 +26532,7 @@
       "last_seen": "2026-10-28T14:31:20.971260+00:00",
       "last_visit_at": "2026-10-28T12:51:57.013169+00:00",
       "is_followed": false,
-      "is_subscriber": false,
+      "is_subscriber": true,
       "is_moderator": false,
       "is_vip": false,
       "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/cdd517fe-def4-11e9-948e-784f43822e80-profile_image-300x300.png"
@@ -26774,7 +26774,7 @@
       "last_seen": "2026-11-14T20:27:11.495546+00:00",
       "last_visit_at": "2026-11-14T20:22:10.774738+00:00",
       "is_followed": false,
-      "is_subscriber": false,
+      "is_subscriber": true,
       "is_moderator": false,
       "is_vip": false,
       "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebe4cd89-b4f4-4cd9-adac-2f30151b4209-profile_image-300x300.png"
@@ -26796,7 +26796,7 @@
       "last_seen": "2026-11-15T01:54:12.958257+00:00",
       "last_visit_at": "2026-11-14T22:21:35.966992+00:00",
       "is_followed": false,
-      "is_subscriber": false,
+      "is_subscriber": true,
       "is_moderator": false,
       "is_vip": false,
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/420ff7b7-de52-4318-a015-3cdd039ff8a7-profile_image-300x300.png"
@@ -27786,7 +27786,7 @@
       "last_seen": "2026-12-24T23:05:38.904654+00:00",
       "last_visit_at": "2026-12-24T23:04:41.211269+00:00",
       "is_followed": false,
-      "is_subscriber": false,
+      "is_subscriber": true,
       "is_moderator": false,
       "is_vip": false,
       "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ebb84563-db81-4b9c-8940-64ed33ccfc7b-profile_image-300x300.png"
