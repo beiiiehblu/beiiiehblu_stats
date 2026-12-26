@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T02:50:25.833654+00:00",
+  "updated_at": "2026-12-26T11:21:22.582446+00:00",
   "count": 357,
   "leaderboards": {
     "level": [
@@ -314,6 +314,20 @@
       },
       {
         "rank": 23,
+        "username": "kotyareg",
+        "display_name": "Kotyareg",
+        "level": 5,
+        "xp": 1735,
+        "value": 1735,
+        "watch_seconds": 20820,
+        "messages": 0,
+        "visits": 28,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
+      },
+      {
+        "rank": 24,
         "username": "makcum45_5",
         "display_name": "makcum45_5",
         "level": 5,
@@ -325,20 +339,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png"
-      },
-      {
-        "rank": 24,
-        "username": "kotyareg",
-        "display_name": "Kotyareg",
-        "level": 5,
-        "xp": 1725,
-        "value": 1725,
-        "watch_seconds": 20700,
-        "messages": 0,
-        "visits": 27,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
       },
       {
         "rank": 25,
@@ -3620,6 +3620,20 @@
       },
       {
         "rank": 23,
+        "username": "kotyareg",
+        "display_name": "Kotyareg",
+        "level": 5,
+        "xp": 1735,
+        "value": 20820,
+        "watch_seconds": 20820,
+        "messages": 0,
+        "visits": 28,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
+      },
+      {
+        "rank": 24,
         "username": "makcum45_5",
         "display_name": "makcum45_5",
         "level": 5,
@@ -3631,20 +3645,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png"
-      },
-      {
-        "rank": 24,
-        "username": "kotyareg",
-        "display_name": "Kotyareg",
-        "level": 5,
-        "xp": 1725,
-        "value": 20700,
-        "watch_seconds": 20700,
-        "messages": 0,
-        "visits": 27,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
       },
       {
         "rank": 25,
@@ -7169,11 +7169,11 @@
         "username": "kotyareg",
         "display_name": "Kotyareg",
         "level": 5,
-        "xp": 1725,
-        "value": 27,
-        "watch_seconds": 20700,
+        "xp": 1735,
+        "value": 28,
+        "watch_seconds": 20820,
         "messages": 0,
-        "visits": 27,
+        "visits": 28,
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
@@ -9472,6 +9472,20 @@
           },
           {
             "rank": 6,
+            "username": "kotyareg",
+            "display_name": "Kotyareg",
+            "level": 5,
+            "xp": 70,
+            "value": 70,
+            "watch_seconds": 840,
+            "messages": 0,
+            "visits": 4,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
+          },
+          {
+            "rank": 7,
             "username": "mr_doom9815",
             "display_name": "mr_doom9815",
             "level": 0,
@@ -9485,7 +9499,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccb73f09-235e-47da-b972-6706d1a3ce39-profile_image-300x300.jpeg"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "username": "holyasss",
             "display_name": "Holyasss",
             "level": 0,
@@ -9497,20 +9511,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/holyasss-profile_image-be1384036a770091-300x300.png"
-          },
-          {
-            "rank": 8,
-            "username": "kotyareg",
-            "display_name": "Kotyareg",
-            "level": 5,
-            "xp": 60,
-            "value": 60,
-            "watch_seconds": 720,
-            "messages": 0,
-            "visits": 3,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
           },
           {
             "rank": 9,
@@ -9614,6 +9614,20 @@
           },
           {
             "rank": 6,
+            "username": "kotyareg",
+            "display_name": "Kotyareg",
+            "level": 5,
+            "xp": 70,
+            "value": 840,
+            "watch_seconds": 840,
+            "messages": 0,
+            "visits": 4,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
+          },
+          {
+            "rank": 7,
             "username": "holyasss",
             "display_name": "Holyasss",
             "level": 0,
@@ -9627,7 +9641,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/holyasss-profile_image-be1384036a770091-300x300.png"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "username": "mr_doom9815",
             "display_name": "mr_doom9815",
             "level": 0,
@@ -9639,20 +9653,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ccb73f09-235e-47da-b972-6706d1a3ce39-profile_image-300x300.jpeg"
-          },
-          {
-            "rank": 8,
-            "username": "kotyareg",
-            "display_name": "Kotyareg",
-            "level": 5,
-            "xp": 60,
-            "value": 720,
-            "watch_seconds": 720,
-            "messages": 0,
-            "visits": 3,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
           },
           {
             "rank": 9,
@@ -9828,6 +9828,20 @@
           },
           {
             "rank": 2,
+            "username": "kotyareg",
+            "display_name": "Kotyareg",
+            "level": 5,
+            "xp": 70,
+            "value": 4,
+            "watch_seconds": 840,
+            "messages": 0,
+            "visits": 4,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
+          },
+          {
+            "rank": 3,
             "username": "xlafanielx",
             "display_name": "xLafanielx",
             "level": 11,
@@ -9839,20 +9853,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/c67e570a-f69f-4308-b5e1-a77d06cdaa87-profile_image-300x300.jpeg"
-          },
-          {
-            "rank": 3,
-            "username": "kotyareg",
-            "display_name": "Kotyareg",
-            "level": 5,
-            "xp": 60,
-            "value": 3,
-            "watch_seconds": 720,
-            "messages": 0,
-            "visits": 3,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
           },
           {
             "rank": 4,
@@ -10391,11 +10391,11 @@
             "username": "kotyareg",
             "display_name": "Kotyareg",
             "level": 5,
-            "xp": 515,
-            "value": 8,
-            "watch_seconds": 6180,
+            "xp": 525,
+            "value": 9,
+            "watch_seconds": 6300,
             "messages": 0,
-            "visits": 8,
+            "visits": 9,
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
@@ -10874,6 +10874,20 @@
           },
           {
             "rank": 23,
+            "username": "kotyareg",
+            "display_name": "Kotyareg",
+            "level": 5,
+            "xp": 1735,
+            "value": 1735,
+            "watch_seconds": 20820,
+            "messages": 0,
+            "visits": 28,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
+          },
+          {
+            "rank": 24,
             "username": "makcum45_5",
             "display_name": "makcum45_5",
             "level": 5,
@@ -10885,20 +10899,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png"
-          },
-          {
-            "rank": 24,
-            "username": "kotyareg",
-            "display_name": "Kotyareg",
-            "level": 5,
-            "xp": 1725,
-            "value": 1725,
-            "watch_seconds": 20700,
-            "messages": 0,
-            "visits": 27,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
           },
           {
             "rank": 25,
@@ -14180,6 +14180,20 @@
           },
           {
             "rank": 23,
+            "username": "kotyareg",
+            "display_name": "Kotyareg",
+            "level": 5,
+            "xp": 1735,
+            "value": 20820,
+            "watch_seconds": 20820,
+            "messages": 0,
+            "visits": 28,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
+          },
+          {
+            "rank": 24,
             "username": "makcum45_5",
             "display_name": "makcum45_5",
             "level": 5,
@@ -14191,20 +14205,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/dbdc9198-def8-11e9-8681-784f43822e80-profile_image-300x300.png"
-          },
-          {
-            "rank": 24,
-            "username": "kotyareg",
-            "display_name": "Kotyareg",
-            "level": 5,
-            "xp": 1725,
-            "value": 20700,
-            "watch_seconds": 20700,
-            "messages": 0,
-            "visits": 27,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
           },
           {
             "rank": 25,
@@ -17729,11 +17729,11 @@
             "username": "kotyareg",
             "display_name": "Kotyareg",
             "level": 5,
-            "xp": 1725,
-            "value": 27,
-            "watch_seconds": 20700,
+            "xp": 1735,
+            "value": 28,
+            "watch_seconds": 20820,
             "messages": 0,
-            "visits": 27,
+            "visits": 28,
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/9b59ad01-72c6-4f85-96ae-eac932fdb62c-profile_image-300x300.png"
@@ -25925,18 +25925,18 @@
       "username": "kotyareg",
       "display_name": "Kotyareg",
       "level": 5,
-      "xp": 1725,
+      "xp": 1735,
       "current_level_xp": 1500,
       "next_level_xp": 2100,
-      "xp_to_next": 375,
-      "progress": 0.375,
-      "watch_seconds": 20700,
+      "xp_to_next": 365,
+      "progress": 0.39166666666666666,
+      "watch_seconds": 20820,
       "messages": 0,
-      "visits": 27,
+      "visits": 28,
       "clips": 0,
       "raids": 0,
-      "last_seen": "2026-12-24T23:06:39.089109+00:00",
-      "last_visit_at": "2026-12-24T23:04:41.211351+00:00",
+      "last_seen": "2026-12-26T11:21:20.137566+00:00",
+      "last_visit_at": "2026-12-26T11:20:20.440386+00:00",
       "is_followed": false,
       "is_subscriber": false,
       "is_moderator": false,
