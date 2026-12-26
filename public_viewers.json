@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T02:41:23.797619+00:00",
+  "updated_at": "2026-12-26T02:50:25.833654+00:00",
   "count": 357,
   "leaderboards": {
     "level": [
@@ -26138,7 +26138,7 @@
       "is_followed": false,
       "is_subscriber": false,
       "is_moderator": false,
-      "is_vip": true,
+      "is_vip": false,
       "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/71086bb7-9d4f-4b29-b45b-c5b072da444d-profile_image-300x300.png"
     },
     "ragnlave": {
