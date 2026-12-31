@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:17:23.346400+00:00",
+  "updated_at": "2026-12-31T19:22:32.619845+00:00",
   "count": 358,
   "leaderboards": {
     "level": [
@@ -2078,6 +2078,20 @@
       },
       {
         "rank": 149,
+        "username": "snowyhill6699",
+        "display_name": "snowyhill6699",
+        "level": 0,
+        "xp": 55,
+        "value": 55,
+        "watch_seconds": 660,
+        "messages": 0,
+        "visits": 3,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ce57700a-def9-11e9-842d-784f43822e80-profile_image-300x300.png"
+      },
+      {
+        "rank": 150,
         "username": "soplya_ad",
         "display_name": "soplya_ad",
         "level": 0,
@@ -2091,7 +2105,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2cbb12e6-a649-44f8-bab8-e22c16f9e662-profile_image-300x300.jpeg"
       },
       {
-        "rank": 150,
+        "rank": 151,
         "username": "harddoom666",
         "display_name": "harddoom666",
         "level": 0,
@@ -2103,20 +2117,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/998f01ae-def8-11e9-b95c-784f43822e80-profile_image-300x300.png"
-      },
-      {
-        "rank": 151,
-        "username": "snowyhill6699",
-        "display_name": "snowyhill6699",
-        "level": 0,
-        "xp": 50,
-        "value": 50,
-        "watch_seconds": 600,
-        "messages": 0,
-        "visits": 3,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ce57700a-def9-11e9-842d-784f43822e80-profile_image-300x300.png"
       },
       {
         "rank": 152,
@@ -5384,6 +5384,20 @@
       },
       {
         "rank": 148,
+        "username": "snowyhill6699",
+        "display_name": "snowyhill6699",
+        "level": 0,
+        "xp": 55,
+        "value": 660,
+        "watch_seconds": 660,
+        "messages": 0,
+        "visits": 3,
+        "clips": 0,
+        "raids": 0,
+        "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ce57700a-def9-11e9-842d-784f43822e80-profile_image-300x300.png"
+      },
+      {
+        "rank": 149,
         "username": "soplya_ad",
         "display_name": "soplya_ad",
         "level": 0,
@@ -5397,7 +5411,7 @@
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2cbb12e6-a649-44f8-bab8-e22c16f9e662-profile_image-300x300.jpeg"
       },
       {
-        "rank": 149,
+        "rank": 150,
         "username": "harddoom666",
         "display_name": "harddoom666",
         "level": 0,
@@ -5409,20 +5423,6 @@
         "clips": 0,
         "raids": 0,
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/998f01ae-def8-11e9-b95c-784f43822e80-profile_image-300x300.png"
-      },
-      {
-        "rank": 150,
-        "username": "snowyhill6699",
-        "display_name": "snowyhill6699",
-        "level": 0,
-        "xp": 50,
-        "value": 600,
-        "watch_seconds": 600,
-        "messages": 0,
-        "visits": 3,
-        "clips": 0,
-        "raids": 0,
-        "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ce57700a-def9-11e9-842d-784f43822e80-profile_image-300x300.png"
       },
       {
         "rank": 151,
@@ -7575,9 +7575,9 @@
         "username": "snowyhill6699",
         "display_name": "snowyhill6699",
         "level": 0,
-        "xp": 50,
+        "xp": 55,
         "value": 3,
-        "watch_seconds": 600,
+        "watch_seconds": 660,
         "messages": 0,
         "visits": 3,
         "clips": 0,
@@ -12680,6 +12680,20 @@
           },
           {
             "rank": 149,
+            "username": "snowyhill6699",
+            "display_name": "snowyhill6699",
+            "level": 0,
+            "xp": 55,
+            "value": 55,
+            "watch_seconds": 660,
+            "messages": 0,
+            "visits": 3,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ce57700a-def9-11e9-842d-784f43822e80-profile_image-300x300.png"
+          },
+          {
+            "rank": 150,
             "username": "soplya_ad",
             "display_name": "soplya_ad",
             "level": 0,
@@ -12693,7 +12707,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2cbb12e6-a649-44f8-bab8-e22c16f9e662-profile_image-300x300.jpeg"
           },
           {
-            "rank": 150,
+            "rank": 151,
             "username": "harddoom666",
             "display_name": "harddoom666",
             "level": 0,
@@ -12705,20 +12719,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/998f01ae-def8-11e9-b95c-784f43822e80-profile_image-300x300.png"
-          },
-          {
-            "rank": 151,
-            "username": "snowyhill6699",
-            "display_name": "snowyhill6699",
-            "level": 0,
-            "xp": 50,
-            "value": 50,
-            "watch_seconds": 600,
-            "messages": 0,
-            "visits": 3,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ce57700a-def9-11e9-842d-784f43822e80-profile_image-300x300.png"
           },
           {
             "rank": 152,
@@ -15986,6 +15986,20 @@
           },
           {
             "rank": 148,
+            "username": "snowyhill6699",
+            "display_name": "snowyhill6699",
+            "level": 0,
+            "xp": 55,
+            "value": 660,
+            "watch_seconds": 660,
+            "messages": 0,
+            "visits": 3,
+            "clips": 0,
+            "raids": 0,
+            "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ce57700a-def9-11e9-842d-784f43822e80-profile_image-300x300.png"
+          },
+          {
+            "rank": 149,
             "username": "soplya_ad",
             "display_name": "soplya_ad",
             "level": 0,
@@ -15999,7 +16013,7 @@
             "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/2cbb12e6-a649-44f8-bab8-e22c16f9e662-profile_image-300x300.jpeg"
           },
           {
-            "rank": 149,
+            "rank": 150,
             "username": "harddoom666",
             "display_name": "harddoom666",
             "level": 0,
@@ -16011,20 +16025,6 @@
             "clips": 0,
             "raids": 0,
             "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/998f01ae-def8-11e9-b95c-784f43822e80-profile_image-300x300.png"
-          },
-          {
-            "rank": 150,
-            "username": "snowyhill6699",
-            "display_name": "snowyhill6699",
-            "level": 0,
-            "xp": 50,
-            "value": 600,
-            "watch_seconds": 600,
-            "messages": 0,
-            "visits": 3,
-            "clips": 0,
-            "raids": 0,
-            "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/ce57700a-def9-11e9-842d-784f43822e80-profile_image-300x300.png"
           },
           {
             "rank": 151,
@@ -18177,9 +18177,9 @@
             "username": "snowyhill6699",
             "display_name": "snowyhill6699",
             "level": 0,
-            "xp": 50,
+            "xp": 55,
             "value": 3,
-            "watch_seconds": 600,
+            "watch_seconds": 660,
             "messages": 0,
             "visits": 3,
             "clips": 0,
@@ -25877,17 +25877,17 @@
       "username": "snowyhill6699",
       "display_name": "snowyhill6699",
       "level": 0,
-      "xp": 50,
+      "xp": 55,
       "current_level_xp": 0,
       "next_level_xp": 100,
-      "xp_to_next": 50,
-      "progress": 0.5,
-      "watch_seconds": 600,
+      "xp_to_next": 45,
+      "progress": 0.55,
+      "watch_seconds": 660,
       "messages": 0,
       "visits": 3,
       "clips": 0,
       "raids": 0,
-      "last_seen": "2026-12-31T19:16:57.041495+00:00",
+      "last_seen": "2026-12-31T19:17:57.242688+00:00",
       "last_visit_at": "2026-12-31T19:16:57.041421+00:00",
       "is_followed": false,
       "is_subscriber": false,
